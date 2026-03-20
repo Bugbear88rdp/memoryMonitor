@@ -1,0 +1,3 @@
+com/example/memory_monitor/controller/MetricsController.class
+com/example/memory_monitor/MemoryMonitorApplication.class
+com/example/memory_monitor/service/MemoryHogService.class
